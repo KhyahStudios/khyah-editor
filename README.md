@@ -2,11 +2,12 @@
 
 # Khyah Editor
 
-Turns HTML animations into video and gives them sound. By [Khyah Studios](https://khyahstudios.com). Free, for Windows.
+Turns HTML animations into video, puts looks on your footage and gives it all sound. By [Khyah Studios](https://khyahstudios.com). Free, for Windows.
 
 ![The Render page of Khyah Editor](app.png)
 
 - Renders MOV with transparency, MP4, WebM or PNG, frame by frame, up to 4K and 60 fps
+- **Looks**: 38 effects for any video, from halftone and VHS to datamosh and depth maps. It cuts out and follows the person by itself, and everything runs on your own PC
 - Keeps each client's files, versions and videos in order
 - **Add sounds** reads the timing from the animation and puts a fitting sound on the right frames
 - Finds the moments in any other video too, and lets you edit the sounds on a timeline
@@ -17,4 +18,4 @@ Turns HTML animations into video and gives them sound. By [Khyah Studios](https:
 
 Windows may show a blue "protected your PC" box because the installer is not signed. Press **More info**, then **Run anyway**. After that the app updates itself.
 
-Khyah Sound is part of Khyah Editor since version 3.0.
+Khyah Sound is part of Khyah Editor since version 3.0, and Khyah Looks since 3.2. The Looks part is free software under the GNU GPL v3, its source is in the app's `looks` folder.
