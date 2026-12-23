@@ -4,7 +4,7 @@
 
 Turns HTML animations into video, puts looks on your footage, tracks things onto it and gives it all sound. By [Khyah Studios](https://khyahstudios.com). Free, for Windows.
 
-![The Render page of Khyah Editor](app.png)
+![The HTML to Video page of Khyah Editor](app.png)
 
 - Renders MOV with transparency, MP4, WebM or PNG, frame by frame, up to 4K and 60 fps
 - **Looks**: 38 effects for any video, from halftone and VHS to datamosh and depth maps. It cuts out and follows the person by itself, and everything runs on your own PC
